@@ -85,6 +85,7 @@ When battles take place in the simulation, pixel-art flashes, explosions and smo
 - 扩充了地图上的国家信息卡，显示地块和国家人口、经济、军队动员等情况。
 - 游戏内 MOD 文本自动跟随原版游戏语言，安装器也提供 15 种语言。存档会保存 MOD 的人口、经济及军事状态。
 - A separate world ranking panel in the game's pixel-art style, with national power, total GDP and GDP per capita views.
+- 暂停按钮上方新增了单独的国力排行榜按钮，点击即可直接打开。 / Click the dedicated world ranking button just above the pause bar to open it directly.
 - Filter by tier without changing global rank. Select a country to see its score breakdown, tier thresholds, economic profile, population, development and tax, or locate it on the map.
 - Expanded country information on the map, including population, the economy and mobilization. Mod text follows the game's language. The installer offers 15 language choices, and mod simulation state is saved with the game.
 
